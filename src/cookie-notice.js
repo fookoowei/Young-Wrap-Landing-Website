@@ -29,7 +29,7 @@ export function initCookieNotice() {
     box.remove()
   })
   const more = document.createElement('a')
-  more.href = 'privacy.html'
+  more.href = '/privacy'
   more.dataset.i18n = 'cookie.more'
   more.textContent = t(lang, 'cookie.more')
   actions.append(ok, more)
